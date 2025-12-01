@@ -1,0 +1,91 @@
+# ---------------------------------------------------------
+# Python cache / build artifacts
+# ---------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pkl
+*.pdb
+*.so
+*.egg
+*.egg-info/
+*.manifest
+*.spec
+
+# Virtual environments
+venv/
+.env/
+.venv/
+
+# Bytecode cache
+*.pyc
+__pycache__/
+
+# Build directories
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Jupyter / IPython
+.ipynb_checkpoints/
+
+# Logs & temp
+*.log
+tmp/
+temp/
+.DS_Store
+
+# ---------------------------------------------------------
+# ML / Model artifacts
+# ---------------------------------------------------------
+# Ignore large model files by default (PyTorch / HF formats)
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+
+# BUT allow publishing the tiny reference model
+!models/fusion_tiny/model.pt
+!models/fusion_tiny/config.json
+
+# Training outputs
+checkpoints/
+runs/
+wandb/
+tensorboard/
+*.ckpt
+
+# Datasets (large)
+datasets/
+data/
+*.csv
+*.jsonl
+
+# ---------------------------------------------------------
+# IDE noise
+# ---------------------------------------------------------
+.vscode/
+.idea/
+*.iml
+
+# Editor backups
+*~
+*.swp
+*.swo
+*.bak
+
+# ---------------------------------------------------------
+# Docker
+# ---------------------------------------------------------
+docker/*/cache/
+*.tar
+
+# ---------------------------------------------------------
+# OS-specific
+# ---------------------------------------------------------
+Thumbs.db
+.DS_Store
+

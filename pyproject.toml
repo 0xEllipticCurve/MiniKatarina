@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "katarina"
+version = "0.1.0"
+description = "MiniKatarina — Lightweight ML-based smart contract analysis"
+
+requires-python = ">=3.8"
+dependencies = [
+    "networkx",
+    "torch",
+    "sentence-transformers",
+    "crytic-compile"
+]
+
+[project.scripts]
+minikatarina = "katarina.cli:main"
+
+[tool.setuptools]
+packages = ["katarina"]

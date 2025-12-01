@@ -1,0 +1,5 @@
+{
+  "input_dim": 768,
+  "hidden": 64,
+  "num_classes": 10
+}
